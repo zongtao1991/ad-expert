@@ -1,0 +1,78 @@
+{
+  "scoring": {
+    "weights": {
+      "roi": 0.5,
+      "cvr": 0.3,
+      "cpa_variance": 0.2
+    },
+    "thresholds": {
+      "scaling_min": 70,
+      "watchlist_min": 40,
+      "drain_below": 40
+    },
+    "normalization": {
+      "roi_cap": 10.0,
+      "cvr_cap": 1.0,
+      "cpa_variance_cap": 5.0
+    }
+  },
+  "cleaning": {
+    "min_impressions": 100,
+    "max_ctr": 0.80,
+    "zero_click_spend_threshold": 0,
+    "null_fill_strategy": "median",
+    "outlier_iqr_factor": 1.5
+  },
+  "field_mapping": {
+    "google_ads": {
+      "Cost": "spend",
+      "Clicks": "clicks",
+      "Impressions": "impressions",
+      "Conversions": "conversions",
+      "ConvValue": "revenue",
+      "CampaignName": "campaign",
+      "AdGroupName": "ad_group"
+    },
+    "meta_ads": {
+      "amount_spent": "spend",
+      "link_clicks": "clicks",
+      "impressions": "impressions",
+      "purchases": "conversions",
+      "purchase_value": "revenue",
+      "campaign_name": "campaign",
+      "adset_name": "ad_group"
+    },
+    "tiktok_ads": {
+      "total_cost": "spend",
+      "click_cnt": "clicks",
+      "show_cnt": "impressions",
+      "convert_cnt": "conversions",
+      "stat_cost": "revenue",
+      "campaign_name": "campaign",
+      "adgroup_name": "ad_group"
+    }
+  },
+  "ai": {
+    "enabled": true,
+    "api_base": "https://api.openai.com/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "model": "gpt-4o",
+    "max_tokens": 2000,
+    "temperature": 0.3,
+    "system_prompt": "你是一位资深广告投放优化师。请基于数据给出精准、可执行的投放决策建议。语言风格：直接、锋利、拒绝废话。"
+  },
+  "feishu": {
+    "webhook_url_env": "FEISHU_WEBHOOK_URL",
+    "webhook_secret_env": "FEISHU_WEBHOOK_SECRET",
+    "card_title": "📊 广告资产健康日报",
+    "card_color": "blue",
+    "max_items_per_card": 20
+  },
+  "pipeline": {
+    "input_dir": "./reports",
+    "archive_dir": "./reports/archive",
+    "snapshot_dir": "./snapshots",
+    "log_file": "./ad_expert.log",
+    "auto_archive": true
+  }
+}

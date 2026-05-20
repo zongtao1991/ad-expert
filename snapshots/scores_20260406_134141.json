@@ -1,0 +1,534 @@
+[
+  {
+    "ad_group": "AdGroup_00",
+    "campaign": "Campaign_A",
+    "score": 69.0,
+    "tier": "Watchlist",
+    "roi": 10.829,
+    "cvr": 0.09,
+    "cpa": 7.52,
+    "cpa_variance": 0.934,
+    "spend": 654.09,
+    "revenue": 7083.22,
+    "conversions": 87.0,
+    "details": {
+      "roi_norm": 1.0,
+      "cvr_norm": 0.09,
+      "cpav_norm": 0.187,
+      "raw_score": 0.4896
+    }
+  },
+  {
+    "ad_group": "AdGroup_18",
+    "campaign": "Campaign_D",
+    "score": 67.9,
+    "tier": "Watchlist",
+    "roi": 41.38,
+    "cvr": 0.0541,
+    "cpa": 8.3,
+    "cpa_variance": 0.927,
+    "spend": 273.88,
+    "revenue": 11333.27,
+    "conversions": 33.0,
+    "details": {
+      "roi_norm": 1.0,
+      "cvr_norm": 0.054,
+      "cpav_norm": 0.185,
+      "raw_score": 0.4791
+    }
+  },
+  {
+    "ad_group": "AdGroup_26",
+    "campaign": "Campaign_B",
+    "score": 67.5,
+    "tier": "Watchlist",
+    "roi": 17.486,
+    "cvr": 0.0313,
+    "cpa": 17.39,
+    "cpa_variance": 0.848,
+    "spend": 747.57,
+    "revenue": 13071.91,
+    "conversions": 43.0,
+    "details": {
+      "roi_norm": 1.0,
+      "cvr_norm": 0.031,
+      "cpav_norm": 0.17,
+      "raw_score": 0.4755
+    }
+  },
+  {
+    "ad_group": "AdGroup_02",
+    "campaign": "Campaign_C",
+    "score": 67.3,
+    "tier": "Watchlist",
+    "roi": 48.582,
+    "cvr": 0.0072,
+    "cpa": 31.46,
+    "cpa_variance": 0.725,
+    "spend": 220.22,
+    "revenue": 10698.67,
+    "conversions": 7.0,
+    "details": {
+      "roi_norm": 1.0,
+      "cvr_norm": 0.007,
+      "cpav_norm": 0.145,
+      "raw_score": 0.4732
+    }
+  },
+  {
+    "ad_group": "AdGroup_24",
+    "campaign": "Campaign_E",
+    "score": 61.4,
+    "tier": "Watchlist",
+    "roi": 8.414,
+    "cvr": 0.0627,
+    "cpa": 40.02,
+    "cpa_variance": 0.65,
+    "spend": 1440.63,
+    "revenue": 12121.81,
+    "conversions": 36.0,
+    "details": {
+      "roi_norm": 0.841,
+      "cvr_norm": 0.063,
+      "cpav_norm": 0.13,
+      "raw_score": 0.4135
+    }
+  },
+  {
+    "ad_group": "AdGroup_27",
+    "campaign": "Campaign_C",
+    "score": 57.9,
+    "tier": "Watchlist",
+    "roi": 2.998,
+    "cvr": 0.8416,
+    "cpa": 47.3,
+    "cpa_variance": 0.587,
+    "spend": 4020.88,
+    "revenue": 12055.08,
+    "conversions": 85.0,
+    "details": {
+      "roi_norm": 0.3,
+      "cvr_norm": 0.842,
+      "cpav_norm": 0.117,
+      "raw_score": 0.3789
+    }
+  },
+  {
+    "ad_group": "AdGroup_23",
+    "campaign": "Campaign_D",
+    "score": 57.0,
+    "tier": "Watchlist",
+    "roi": 7.68,
+    "cvr": 0.0631,
+    "cpa": 20.87,
+    "cpa_variance": 0.818,
+    "spend": 1815.93,
+    "revenue": 13945.46,
+    "conversions": 87.0,
+    "details": {
+      "roi_norm": 0.768,
+      "cvr_norm": 0.063,
+      "cpav_norm": 0.164,
+      "raw_score": 0.3702
+    }
+  },
+  {
+    "ad_group": "AdGroup_16",
+    "campaign": "Campaign_B",
+    "score": 56.2,
+    "tier": "Watchlist",
+    "roi": 7.662,
+    "cvr": 0.0543,
+    "cpa": 6.87,
+    "cpa_variance": 0.94,
+    "spend": 488.04,
+    "revenue": 3739.38,
+    "conversions": 71.0,
+    "details": {
+      "roi_norm": 0.766,
+      "cvr_norm": 0.054,
+      "cpav_norm": 0.188,
+      "raw_score": 0.3618
+    }
+  },
+  {
+    "ad_group": "AdGroup_28",
+    "campaign": "Campaign_D",
+    "score": 51.5,
+    "tier": "Watchlist",
+    "roi": 6.679,
+    "cvr": 0.0643,
+    "cpa": 4.66,
+    "cpa_variance": 0.959,
+    "spend": 419.03,
+    "revenue": 2798.55,
+    "conversions": 90.0,
+    "details": {
+      "roi_norm": 0.668,
+      "cvr_norm": 0.064,
+      "cpav_norm": 0.192,
+      "raw_score": 0.3148
+    }
+  },
+  {
+    "ad_group": "AdGroup_13",
+    "campaign": "Campaign_D",
+    "score": 50.5,
+    "tier": "Watchlist",
+    "roi": 1.053,
+    "cvr": 0.9,
+    "cpa": 165.9,
+    "cpa_variance": 0.45,
+    "spend": 4479.4,
+    "revenue": 4715.34,
+    "conversions": 27.0,
+    "details": {
+      "roi_norm": 0.105,
+      "cvr_norm": 0.9,
+      "cpav_norm": 0.09,
+      "raw_score": 0.3046
+    }
+  },
+  {
+    "ad_group": "AdGroup_20",
+    "campaign": "Campaign_A",
+    "score": 50.4,
+    "tier": "Watchlist",
+    "roi": 0.585,
+    "cvr": 2.0435,
+    "cpa": 42.0,
+    "cpa_variance": 0.633,
+    "spend": 1973.95,
+    "revenue": 1154.7,
+    "conversions": 47.0,
+    "details": {
+      "roi_norm": 0.058,
+      "cvr_norm": 1.0,
+      "cpav_norm": 0.127,
+      "raw_score": 0.3039
+    }
+  },
+  {
+    "ad_group": "AdGroup_17",
+    "campaign": "Campaign_C",
+    "score": 50.2,
+    "tier": "Watchlist",
+    "roi": 6.034,
+    "cvr": 0.0277,
+    "cpa": 92.74,
+    "cpa_variance": 0.189,
+    "spend": 1020.12,
+    "revenue": 6155.74,
+    "conversions": 11.0,
+    "details": {
+      "roi_norm": 0.603,
+      "cvr_norm": 0.028,
+      "cpav_norm": 0.038,
+      "raw_score": 0.3025
+    }
+  },
+  {
+    "ad_group": "AdGroup_04",
+    "campaign": "Campaign_E",
+    "score": 49.4,
+    "tier": "Watchlist",
+    "roi": 6.326,
+    "cvr": 0.0325,
+    "cpa": 21.47,
+    "cpa_variance": 0.812,
+    "spend": 1330.96,
+    "revenue": 8419.16,
+    "conversions": 62.0,
+    "details": {
+      "roi_norm": 0.633,
+      "cvr_norm": 0.032,
+      "cpav_norm": 0.162,
+      "raw_score": 0.2935
+    }
+  },
+  {
+    "ad_group": "AdGroup_06",
+    "campaign": "Campaign_B",
+    "score": 41.8,
+    "tier": "Watchlist",
+    "roi": 4.65,
+    "cvr": 0.0626,
+    "cpa": 19.91,
+    "cpa_variance": 0.826,
+    "spend": 1592.97,
+    "revenue": 7406.93,
+    "conversions": 80.0,
+    "details": {
+      "roi_norm": 0.465,
+      "cvr_norm": 0.063,
+      "cpav_norm": 0.165,
+      "raw_score": 0.2182
+    }
+  },
+  {
+    "ad_group": "AdGroup_15",
+    "campaign": "Campaign_A",
+    "score": 39.8,
+    "tier": "Drain",
+    "roi": 2.951,
+    "cvr": 0.1932,
+    "cpa": 135.68,
+    "cpa_variance": 0.186,
+    "spend": 4613.28,
+    "revenue": 13613.5,
+    "conversions": 34.0,
+    "details": {
+      "roi_norm": 0.295,
+      "cvr_norm": 0.193,
+      "cpav_norm": 0.037,
+      "raw_score": 0.1981
+    }
+  },
+  {
+    "ad_group": "AdGroup_25",
+    "campaign": "Campaign_A",
+    "score": 37.6,
+    "tier": "Drain",
+    "roi": 3.472,
+    "cvr": 0.108,
+    "cpa": 27.92,
+    "cpa_variance": 0.756,
+    "spend": 2736.35,
+    "revenue": 9501.06,
+    "conversions": 98.0,
+    "details": {
+      "roi_norm": 0.347,
+      "cvr_norm": 0.108,
+      "cpav_norm": 0.151,
+      "raw_score": 0.1758
+    }
+  },
+  {
+    "ad_group": "AdGroup_21",
+    "campaign": "Campaign_B",
+    "score": 36.4,
+    "tier": "Drain",
+    "roi": 3.12,
+    "cvr": 0.0876,
+    "cpa": 63.33,
+    "cpa_variance": 0.446,
+    "spend": 1393.18,
+    "revenue": 4346.27,
+    "conversions": 22.0,
+    "details": {
+      "roi_norm": 0.312,
+      "cvr_norm": 0.088,
+      "cpav_norm": 0.089,
+      "raw_score": 0.1644
+    }
+  },
+  {
+    "ad_group": "AdGroup_29",
+    "campaign": "Campaign_E",
+    "score": 33.5,
+    "tier": "Drain",
+    "roi": 2.713,
+    "cvr": 0.0352,
+    "cpa": 145.15,
+    "cpa_variance": 0.269,
+    "spend": 4935.09,
+    "revenue": 13388.38,
+    "conversions": 34.0,
+    "details": {
+      "roi_norm": 0.271,
+      "cvr_norm": 0.035,
+      "cpav_norm": 0.054,
+      "raw_score": 0.1355
+    }
+  },
+  {
+    "ad_group": "AdGroup_08",
+    "campaign": "Campaign_D",
+    "score": 31.1,
+    "tier": "Drain",
+    "roi": 2.327,
+    "cvr": 0.0221,
+    "cpa": 81.07,
+    "cpa_variance": 0.291,
+    "spend": 2756.22,
+    "revenue": 6413.12,
+    "conversions": 34.0,
+    "details": {
+      "roi_norm": 0.233,
+      "cvr_norm": 0.022,
+      "cpav_norm": 0.058,
+      "raw_score": 0.1113
+    }
+  },
+  {
+    "ad_group": "AdGroup_19",
+    "campaign": "Campaign_E",
+    "score": 31.1,
+    "tier": "Drain",
+    "roi": 2.067,
+    "cvr": 0.0985,
+    "cpa": 51.89,
+    "cpa_variance": 0.546,
+    "spend": 1660.39,
+    "revenue": 3431.97,
+    "conversions": 32.0,
+    "details": {
+      "roi_norm": 0.207,
+      "cvr_norm": 0.098,
+      "cpav_norm": 0.109,
+      "raw_score": 0.111
+    }
+  },
+  {
+    "ad_group": "AdGroup_05",
+    "campaign": "Campaign_A",
+    "score": 29.9,
+    "tier": "Drain",
+    "roi": 3.473,
+    "cvr": 0.0063,
+    "cpa": 332.95,
+    "cpa_variance": 1.91,
+    "spend": 3329.49,
+    "revenue": 11564.51,
+    "conversions": 10.0,
+    "details": {
+      "roi_norm": 0.347,
+      "cvr_norm": 0.006,
+      "cpav_norm": 0.382,
+      "raw_score": 0.0991
+    }
+  },
+  {
+    "ad_group": "AdGroup_12",
+    "campaign": "Campaign_C",
+    "score": 29.6,
+    "tier": "Drain",
+    "roi": 1.576,
+    "cvr": 0.061,
+    "cpa": 117.51,
+    "cpa_variance": 0.027,
+    "spend": 4700.52,
+    "revenue": 7406.93,
+    "conversions": 40.0,
+    "details": {
+      "roi_norm": 0.158,
+      "cvr_norm": 0.061,
+      "cpav_norm": 0.005,
+      "raw_score": 0.096
+    }
+  },
+  {
+    "ad_group": "AdGroup_22",
+    "campaign": "Campaign_C",
+    "score": 23.6,
+    "tier": "Drain",
+    "roi": 0.582,
+    "cvr": 0.0776,
+    "cpa": 68.07,
+    "cpa_variance": 0.405,
+    "spend": 4152.25,
+    "revenue": 2418.32,
+    "conversions": 61.0,
+    "details": {
+      "roi_norm": 0.058,
+      "cvr_norm": 0.078,
+      "cpav_norm": 0.081,
+      "raw_score": 0.0362
+    }
+  },
+  {
+    "ad_group": "AdGroup_10",
+    "campaign": "Campaign_A",
+    "score": 21.0,
+    "tier": "Drain",
+    "roi": 0.334,
+    "cvr": 0.0211,
+    "cpa": 151.54,
+    "cpa_variance": 0.325,
+    "spend": 4849.44,
+    "revenue": 1618.37,
+    "conversions": 32.0,
+    "details": {
+      "roi_norm": 0.033,
+      "cvr_norm": 0.021,
+      "cpav_norm": 0.065,
+      "raw_score": 0.01
+    }
+  },
+  {
+    "ad_group": "AdGroup_09",
+    "campaign": "Campaign_E",
+    "score": 19.8,
+    "tier": "Drain",
+    "roi": 0.395,
+    "cvr": 0.0292,
+    "cpa": 28.38,
+    "cpa_variance": 0.752,
+    "spend": 965.03,
+    "revenue": 381.29,
+    "conversions": 34.0,
+    "details": {
+      "roi_norm": 0.04,
+      "cvr_norm": 0.029,
+      "cpav_norm": 0.15,
+      "raw_score": -0.0016
+    }
+  },
+  {
+    "ad_group": "AdGroup_01",
+    "campaign": "Campaign_B",
+    "score": 19.6,
+    "tier": "Drain",
+    "roi": 0.717,
+    "cvr": 0.0,
+    "cpa": 0.0,
+    "cpa_variance": 1.0,
+    "spend": 2501.13,
+    "revenue": 1793.91,
+    "conversions": 0.0,
+    "details": {
+      "roi_norm": 0.072,
+      "cvr_norm": 0.0,
+      "cpav_norm": 0.2,
+      "raw_score": -0.0041
+    }
+  },
+  {
+    "ad_group": "AdGroup_14",
+    "campaign": "Campaign_E",
+    "score": 19.3,
+    "tier": "Drain",
+    "roi": 2.535,
+    "cvr": 0.0071,
+    "cpa": 501.6,
+    "cpa_variance": 3.385,
+    "spend": 3009.6,
+    "revenue": 7628.56,
+    "conversions": 6.0,
+    "details": {
+      "roi_norm": 0.253,
+      "cvr_norm": 0.007,
+      "cpav_norm": 0.677,
+      "raw_score": -0.0065
+    }
+  },
+  {
+    "ad_group": "AdGroup_11",
+    "campaign": "Campaign_B",
+    "score": 0.7,
+    "tier": "Drain",
+    "roi": 0.121,
+    "cvr": 0.0022,
+    "cpa": 971.73,
+    "cpa_variance": 7.494,
+    "spend": 3886.91,
+    "revenue": 471.44,
+    "conversions": 4.0,
+    "details": {
+      "roi_norm": 0.012,
+      "cvr_norm": 0.002,
+      "cpav_norm": 1.0,
+      "raw_score": -0.1933
+    }
+  }
+]

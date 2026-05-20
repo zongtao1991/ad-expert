@@ -1,0 +1,21 @@
+[2026-04-06 13:41:41] INFO    ==================================================
+[2026-04-06 13:41:41] INFO    Pipeline 启动 [run_id=20260406_134141]
+[2026-04-06 13:41:41] INFO    ==================================================
+[2026-04-06 13:41:41] INFO    读取 ./reports/sample_report.csv: 30 行, 字段: ['campaign', 'ad_group', 'impressions', 'clicks', 'spend', 'conversions', 'revenue']
+[2026-04-06 13:41:41] INFO    自动识别平台: google_ads (匹配 3 个字段)
+[2026-04-06 13:41:41] INFO    字段映射 [google_ads] 完成
+[2026-04-06 13:41:41] INFO    合并后: 30 行
+[2026-04-06 13:41:41] INFO    空值统计:
+impressions    1
+conversions    1
+revenue        1
+dtype: int64
+[2026-04-06 13:41:41] WARNING 坏账数据: 2 行, 浪费消耗: ¥470.50 — 已标记移除
+[2026-04-06 13:41:41] INFO    清洗完成: 30 → 28 行 (移除 2 行)
+[2026-04-06 13:41:41] INFO    展示量过滤 (<100): 28 → 28 行
+[2026-04-06 13:41:41] INFO    评分完成: 28 个广告组 → {'Watchlist': 14, 'Drain': 14}
+[2026-04-06 13:41:41] INFO    正在生成 AI 分析...
+[2026-04-06 13:41:41] INFO    AI 分析已禁用或缺少 API Key，使用规则引擎生成建议
+[2026-04-06 13:41:41] INFO    分析报告已保存: snapshots/report_20260406_134141.md
+[2026-04-06 13:41:41] INFO    Dry-run 模式，跳过飞书推送
+[2026-04-06 13:41:41] INFO    Pipeline 完成 ✅ {'run_id': '20260406_134141', 'status': 'success', 'files_processed': 1, 'total_ad_groups': 28, 'tiers': {'Scaling': 0, 'Watchlist': 14, 'Drain': 14}, 'feishu_pushed': False, 'errors': []}
